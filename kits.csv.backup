@@ -1,0 +1,21 @@
+id,name,components,output_product_id,output_qty_per_kit
+1,Breakfast Kit,,31,1
+2,Snack Pack,,33,1
+3,Healthy Lunch,,46,1
+4,Vegetable Medley,,18,1
+5,Seafood Delight,,10,1
+6,Pantry Essentials,,19,1
+7,Fruit Basket,,24,1
+8,Dairy Combo,,28,1
+9,Meat Lover's Kit,,47,1
+10,Vegetarian Kit,,34,1
+11,Beverage Sampler,,41,1
+12,Dessert Pack,,29,1
+13,Salad Kit,,45,1
+14,Protein Pack,,4,1
+15,Snack & Drink,,42,1
+16,Healthy Breakfast,,32,1
+17,Quick Lunch,,22,1
+18,Seafood & Veggies,,23,1
+19,Pantry & Snacks,,49,1
+20,Fruit & Dairy,,30,1

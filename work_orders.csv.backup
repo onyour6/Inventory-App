@@ -1,0 +1,21 @@
+id,finished_product_id,quantity,status
+1,10,5,In Progress
+2,17,3,Completed
+3,4,10,In Progress
+4,47,2,Completed
+5,30,7,In Progress
+6,2,20,Completed
+7,11,15,In Progress
+8,28,8,Completed
+9,3,12,In Progress
+10,50,6,Completed
+11,6,25,In Progress
+12,15,30,Completed
+13,34,18,In Progress
+14,25,22,Completed
+15,9,14,In Progress
+16,39,10,Completed
+17,14,16,In Progress
+18,21,19,Completed
+19,5,28,In Progress
+20,13,24,Completed

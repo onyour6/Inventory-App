@@ -1,0 +1,86 @@
+id,name,description,category,quantity,price,low_stock_threshold,supplier_id,barcode
+1,Strawberries,,Fruit,13,5.99,10,1,0084013430950
+2,Whole Milk,1 Gallon,Dairy,1,3.49,5,2,0123456789012
+3,Cheddar Cheese,8 oz,Dairy,8,4.99,5,2,0123456789029
+4,Chicken Breasts,,Meat,20,7.99,10,0,0084013430967
+5,Broccoli,,Vegetable,6,2.49,5,1,0084013430974
+6,Carrots,,Vegetable,40,1.99,10,1,0084013430981
+7,Apple Juice,64 oz,Beverage,12,3.99,5,3,0084013430998
+8,Whole Wheat Bread,,Bakery,18,2.99,5,4,0084013431001
+9,Orange Juice,64 oz,Beverage,8,4.49,5,3,0084013431018
+10,Salmon Fillets,,Seafood,10,12.99,5,0,0084013431025
+11,Eggs,Dozen,Dairy,30,2.99,10,2,0084013431032
+12,Greek Yogurt,6 oz,Dairy,25,1.49,5,2,0084013431049
+13,Almonds,16 oz,Nuts,15,9.99,5,5,0084013431056
+14,Peanut Butter,16 oz,Pantry,20,3.99,5,5,0084013431063
+15,Tomatoes,,Vegetable,50,2.79,10,1,0084013431070
+16,Spinach,,Vegetable,35,2.49,5,1,0084013431087
+17,Beef Steak,,Meat,12,14.99,5,0,0084013431094
+18,Salad Mix,,Vegetable,40,3.99,10,1,0084013431100
+19,Pasta,16 oz,Pantry,60,1.49,10,5,0084013431117
+20,Spaghetti Sauce,24 oz,Pantry,25,2.99,5,5,0084013431124
+21,Rice,5 lb,Pantry,40,4.49,10,5,0084013431131
+22,Black Beans,15 oz,Pantry,50,1.29,10,5,0084013431148
+23,Salmon Can,12 oz,Seafood,30,3.49,5,0,0084013431155
+24,Orange,Each,Fruit,80,0.99,20,1,0084013431162
+25,Banana,Each,Fruit,100,0.49,20,1,0084013431179
+26,Strawberry Jam,16 oz,Pantry,20,3.49,5,5,0084013431186
+27,Honey,12 oz,Pantry,25,5.49,5,5,0084013431193
+28,Butter,1 lb,Dairy,30,4.99,10,2,0084013431209
+29,Ice Cream,1 qt,Dairy,15,6.99,5,2,0084013431216
+30,Shrimp,1 lb,Seafood,20,11.99,5,0,0084013431223
+31,Cereal,12 oz,Breakfast,40,3.49,10,4,0084013431230
+32,Oatmeal,18 oz,Breakfast,35,2.99,10,4,0084013431247
+33,Granola Bars,6 ct,Snacks,50,4.99,10,4,0084013431254
+34,Potatoes,5 lb,Vegetable,60,3.99,15,1,0084013431261
+35,Onions,3 lb,Vegetable,50,2.49,10,1,0084013431278
+36,Cucumber,,Vegetable,40,1.29,10,1,0084013431285
+37,Milk Chocolate,4 oz,Snacks,25,1.99,5,4,0084013431292
+38,Dark Chocolate,4 oz,Snacks,20,2.49,5,4,0084013431308
+39,Almond Milk,64 oz,Beverage,15,3.99,5,3,0084013431315
+40,Coffee,12 oz,Beverage,25,6.99,5,3,0084013431322
+41,Tea Bags,20 ct,Beverage,30,2.99,5,3,0084013431339
+42,Soda,12 oz,Beverage,60,0.99,10,3,0084013431346
+43,Water Bottle,16.9 oz,Beverage,100,0.79,20,3,0084013431353
+44,Peas,12 oz,Vegetable,40,1.49,10,1,0084013431360
+45,Green Beans,12 oz,Vegetable,35,1.79,10,1,0084013431377
+46,Lettuce,,Vegetable,25,1.99,5,1,0084013431384
+47,Pork Chops,,Meat,15,9.99,5,0,0084013431391
+48,Turkey Slices,1 lb,Meat,20,7.49,5,0,0084013431407
+49,Whole Wheat Crackers,8 oz,Snacks,30,2.99,10,4,0084013431414
+50,Cheese Slices,8 oz,Dairy,25,4.49,5,2,0084013431421
+51,Carrot Juice,12 oz,Beverage,15,2.99,5,3,0084013431438
+52,Pineapple,Each,Fruit,20,3.49,5,1,0084013431445
+53,Blueberries,6 oz,Fruit,25,4.99,5,1,0084013431452
+54,Raspberries,6 oz,Fruit,20,4.99,5,1,0084013431469
+55,Corn,12 oz,Vegetable,30,1.49,10,1,0084013431476
+56,Sweet Potatoes,3 lb,Vegetable,40,3.99,10,1,0084013431483
+57,Avocado,Each,Fruit,30,1.49,10,1,0084013431490
+58,Mango,Each,Fruit,25,1.99,5,1,0084013431506
+59,Kiwi,Each,Fruit,20,0.79,5,1,0084013431513
+60,Chia Seeds,12 oz,Pantry,15,5.99,5,5,0084013431520
+61,Flax Seeds,12 oz,Pantry,20,4.99,5,5,0084013431537
+62,Quinoa,16 oz,Pantry,25,6.49,5,5,0084013431544
+63,Couscous,16 oz,Pantry,30,3.49,10,5,0084013431551
+64,Barley,16 oz,Pantry,20,2.99,5,5,0084013431568
+65,Bulgur,16 oz,Pantry,25,3.49,5,5,0084013431575
+66,Lentils,16 oz,Pantry,30,2.49,10,5,0084013431582
+67,Chickpeas,15 oz,Pantry,40,1.29,10,5,0084013431599
+68,Black Tea,20 ct,Beverage,30,2.99,5,3,0084013431605
+69,Green Tea,20 ct,Beverage,25,2.99,5,3,0084013431612
+70,Herbal Tea,20 ct,Beverage,20,3.49,5,3,0084013431629
+71,Espresso,12 oz,Beverage,15,7.99,5,3,0084013431636
+72,Cappuccino Mix,10 ct,Beverage,20,4.99,5,3,0084013431643
+73,Mocha Mix,10 ct,Beverage,15,5.49,5,3,0084013431650
+74,Whipped Cream,8 oz,Dairy,25,2.99,5,2,0084013431667
+75,Sour Cream,16 oz,Dairy,20,2.49,5,2,0084013431674
+76,Cottage Cheese,16 oz,Dairy,15,3.49,5,2,0084013431681
+77,Iceberg Lettuce,,Vegetable,30,1.49,10,1,0084013431698
+78,Romaine Lettuce,,Vegetable,25,1.99,5,1,0084013431704
+79,Arugula,,Vegetable,20,2.49,5,1,0084013431711
+80,Kale,,Vegetable,15,2.99,5,1,0084013431728
+81,Collard Greens,,Vegetable,20,2.49,5,1,0084013431735
+82,Swiss Chard,,Vegetable,15,2.99,5,1,0084013431742
+83,Beets,,Vegetable,30,1.99,10,1,0084013431759
+84,Radishes,,Vegetable,25,1.49,10,1,0084013431766
+85,Celery,,Vegetable,20,1.99,5,1,0084013431773

@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive",
+		"git.allowForcePush": true,
+		"git.ignoreLimitWarning": true
+	}
+}
